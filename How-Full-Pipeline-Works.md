@@ -2,7 +2,7 @@
 #### Step 1: Collecting required external libraries
 Required external libraries can be found [here](https://drive.google.com/file/d/0B8ZGlkqDw7hFWmMwMmt3MmpudUk/view?usp=sharing).
 
-#### Step 2: Collecting the input data
+#### Step 2: Collecting the Lucene indexes 
 A collection of common noun mentions extracted from Wikipedia can be found [here](https://www.dropbox.com/s/4s2fu9d4wp06llf/common_nouns.xml.bz2?dl=0). Details of the extraction process can be found in this [project](https://github.com/wasiahmad/Mining-Wikipedia/tree/master/WikiMiner).
 
 ## Full Pipeline Step-by-Step
